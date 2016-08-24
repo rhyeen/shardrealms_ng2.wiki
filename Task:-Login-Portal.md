@@ -1,5 +1,3 @@
-# Task: Login Portal
-
 Points: 5
 ___
 Assigned to: NA
