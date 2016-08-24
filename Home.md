@@ -8,7 +8,11 @@ Here you will find the feature list for the app and what you can do to help in t
 
 No tasks completed yet.  Be the first to contribute!
 
-## High priority tasks
+## Assigned tasks
+
+No tasks assigned.  Feel free to grab one from the lists below!
+
+## High priority unassigned tasks
 
 Empty.
 
