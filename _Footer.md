@@ -1,0 +1,1 @@
+If you wish to help contribute to Shardrealms, please contact *shardrealms@gmail.com*.
