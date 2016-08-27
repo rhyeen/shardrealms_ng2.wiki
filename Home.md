@@ -14,6 +14,7 @@ No tasks assigned.  Feel free to grab one from the lists below!
 
 ## High priority unassigned tasks
 
+[Time & World Events Page (phase 1)](https://github.com/rhyeen/shardrealms_ng2/wiki/Task:-Time-&-World-Events-Page-(phase-1))
 [Login Portal](https://github.com/rhyeen/shardrealms_ng2/wiki/Task:-Login-Portal)
 
 ## Backlog
