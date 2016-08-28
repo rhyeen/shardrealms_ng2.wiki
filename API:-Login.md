@@ -1,4 +1,4 @@
-# `POST` auth/login
+# `POST` v1/auth/login
 
 ## Payload
 
