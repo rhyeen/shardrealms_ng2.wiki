@@ -19,5 +19,3 @@ No tasks assigned.  Feel free to grab one from the lists below!
 ## Backlog (Low priority or not yet defined)
 
 * [Login Portal](https://github.com/rhyeen/shardrealms_ng2/wiki/Task:-Login-Portal)
-
-Empty.
