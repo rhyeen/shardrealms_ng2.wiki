@@ -8,3 +8,4 @@ ___
 
 ## Description
 
+Time in Shardrealms needs to be tracked via a time tracking page.  Users will have a view of the current time and be able to manipulate it directly or alter time by increments.  Current relevant events are also displayed at the bottom of the screen.
