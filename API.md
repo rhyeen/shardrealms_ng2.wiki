@@ -8,12 +8,14 @@
 
 ## Calendar
 
-[Get current time]()
+[Get current time](https://github.com/rhyeen/shardrealms_ng2/wiki/API:-Get-current-time)
 
-[Set current time]()
+[Set current time](https://github.com/rhyeen/shardrealms_ng2/wiki/API:-Set-current-time)
 
-[Get eras]()
+[Get eras](https://github.com/rhyeen/shardrealms_ng2/wiki/API:-Get-eras)
 
-[Add era]()
+[Add era](https://github.com/rhyeen/shardrealms_ng2/wiki/API:-Add-era)
 
-[Remove era]()
+[Update era](https://github.com/rhyeen/shardrealms_ng2/wiki/API:-Update-era)
+
+[Remove era](https://github.com/rhyeen/shardrealms_ng2/wiki/API:-Delete-era)
