@@ -1,4 +1,4 @@
-# `PUT` calendar/era?campaign={0}&era={1}
+# `PUT` calendar/era?campaign={0}
 
 ## Parameters
 
@@ -35,11 +35,17 @@ Status: `400`
 
 Message: `Invalid campaign`
 
-#### Era invalid
+#### Invalid fields
 
 Status: `400`
 
-Message: `Invalid era`
+Payload:
+~~~~
+{
+    'new_era': <'BAD' if invalid, undefined otherwise>,
+    'previous_era': <'BAD' if invalid, undefined otherwise>
+}
+~~~~
 
 #### Era exists
 
